@@ -1,0 +1,11 @@
+Target dependency graph (4 targets)
+Target 'AllIncludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'MobileModelRouterTests-product' in project 'MobileModelRouter'
+➜ Dependency on target 'MobileModelRouterTests-product' in project 'MobileModelRouter' via transitive dependency through 'MobileModelRouterTests-test-runner'
+➜ Explicit dependency on target 'MobileModelRouter-product' in project 'MobileModelRouter'
+➜ Explicit dependency on target 'MobileModelRouter' in project 'MobileModelRouter'
+Target 'MobileModelRouter-product' in project 'MobileModelRouter'
+➜ Explicit dependency on target 'MobileModelRouter' in project 'MobileModelRouter'
+Target 'MobileModelRouterTests-product' in project 'MobileModelRouter'
+➜ Explicit dependency on target 'MobileModelRouter' in project 'MobileModelRouter'
+Target 'MobileModelRouter' in project 'MobileModelRouter' (no dependencies)
